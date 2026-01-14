@@ -1,3 +1,4 @@
+
 const slides = document.querySelectorAll(".slide");
 const wrapper = document.querySelector(".main");
 let counter = 0;
