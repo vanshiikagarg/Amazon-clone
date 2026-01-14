@@ -74,7 +74,8 @@ body {
 
 .search {
     height: 60px;
-    width: 800px;
+    width:100%;
+    max-width: 800px;
 
     display: flex;
 justify-content: center;
@@ -246,6 +247,7 @@ justify-content: center;
     display: flex;
     align-items: center;
     gap: 20px;
+        flex-wrap: wrap;
 }
 
 .Electronics-item {
@@ -422,6 +424,7 @@ justify-content: center;
     display: flex;
     align-items: center;
     gap: 30px;
+        flex-wrap: wrap;
 }
 
 .wholesale-item,
@@ -647,7 +650,7 @@ padding: 25px 0px 0px 0px;
 .main-slider,
 .main-scroller {
     height: 265px;
-    width: 1430px;
+    width: 100%;
     padding: 10px 20px 10px 20px;
     background-color: white;
     margin-bottom: 20px;
@@ -655,6 +658,7 @@ padding: 25px 0px 0px 0px;
     display: flex;
     align-items: center;
     overflow: hidden;
+    position: relative;
 }
 
 .main-slider h2,
@@ -681,7 +685,7 @@ padding: 25px 0px 0px 0px;
 .images,
 .makeup-item {
     width: 100%;
-    height: auto;
+    height: 100%;
     display: flex;
     position: relative;
     margin: auto;
@@ -690,6 +694,7 @@ padding: 25px 0px 0px 0px;
     scroll-behavior: smooth;
     gap: 10px;
     scrollbar-width: none;
+    object-fit: cover;
 }
 
 .image,
@@ -742,7 +747,7 @@ padding: 25px 0px 0px 0px;
 
 .smartphones {
     height: 230px;
-    width: 1430px;
+    width: 100%;
     position: relative;
     padding: 10px 20px 10px 20px;
     background-color: white;
@@ -847,4 +852,83 @@ gap:20px
 #text{
     padding-left:250px;
     font-size: 16px;
+}
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        flex-wrap: nowrap;
+        height: 45px;
+        padding: 10px;
+    }
+     
+
+    .navbar img {
+        width: 90px;
+    }
+
+    .search {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #text {
+        width: 100%;
+        padding-left: 10px;
+    }
+
+    /* Hide large nav bar */
+    .nav-bar2 {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    /* Main cards */
+    .Electronics-item,
+    .Amazon-brands,
+    .Home-item,
+    .sign-in,
+    .wholesale-item,
+    .category-business,
+    .category-home,
+    .category-sports {
+        max-width: 100%;
+        margin: 10px 0;
+    }
+
+    /* Sliders */
+    .main-slider,
+    .main-scroller,
+    .smartphones {
+        height: auto;
+    }
+
+    /* Footer */
+    .footer-main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .icon-img {
+        padding-left: 0;
+        justify-content: center;
+    }
+      .navbar > * {
+    flex-shrink: 1;   /* allow shrinking */
+}
+}
+
+@media (max-width: 1024px) {
+    .search {
+        max-width: 600px;
+    }
+
+    .main-part,
+    .main-items {
+        justify-content: center;
+    }
+    .navbar > * {
+    flex-shrink: 1;   /* allow shrinking */
+}
 }
